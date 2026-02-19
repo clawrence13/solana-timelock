@@ -1,0 +1,13 @@
+# Anchor
+.target/
+.anchor/
+
+# Node
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
